@@ -234,6 +234,10 @@ try {
   app.use('/api/chat', require('./api/chat'));
   console.log('✓ Chat routes loaded');
 
+  console.log('Loading parent routes...');
+  app.use('/api/parents', require('./api/parents'));
+  console.log('✓ Parent routes loaded');
+
   const { verifyToken, isHRManager, isFinanceManager, isRegistrar, isRector, isAdmissionOfficer, isLibrarian, isSuperAdmin, isPrincipal, isBDAgent } = require('./middleware/auth');
 
   console.log('Loading institutional routes...');

@@ -1,0 +1,35 @@
+.global-column-filter-row th,
+.global-column-filter-cell {
+  background: #f8fafc;
+  padding: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.global-column-filter-input {
+  width: 100%;
+  min-width: 88px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.2;
+  outline: none;
+  padding: 7px 9px;
+}
+
+.global-column-filter-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.14);
+}
+
+.global-column-filter-input::placeholder {
+  color: #94a3b8;
+}
+
+@media print {
+  .global-column-filter-row {
+    display: none !important;
+  }
+}

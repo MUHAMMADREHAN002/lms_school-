@@ -16,6 +16,7 @@ import PublicRoute from './components/PublicRoute'
 import Chat from './pages/Chat'
 import VerifyOTP from './pages/VerifyOTP'
 import { ToastProvider } from './components/Toast'
+import TableColumnFilters from './components/TableColumnFilters'
 
 function App() {
   // Restore session from localStorage if "Remember me" was used
@@ -26,6 +27,7 @@ function App() {
 
   return (
     <ToastProvider>
+      <TableColumnFilters />
       <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <Routes>
           <Route path="/" element={<Navigate to="/signin" replace />} />

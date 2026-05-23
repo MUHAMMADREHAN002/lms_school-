@@ -26,7 +26,8 @@ router.get('/pending-enrollments', async (req, res) => {
              u.name as student_name, u.email as student_email,
              c.title as label, cl.name as class_name, cl.section as class_section
       FROM enrollments e
-      JOIN users u ON e.student_id = u.id
+      JOIN students s ON e.student_id = s.id
+      JOIN users u ON s.user_id = u.id
       JOIN courses c ON e.course_id = c.id
       LEFT JOIN classes cl ON c.class_id = cl.id
       WHERE c.teacher_id = ? AND e.status = 'pending'
@@ -38,7 +39,8 @@ router.get('/pending-enrollments', async (req, res) => {
              u.name as student_name, u.email as student_email,
              cl.name as label, cl.name as class_name, cl.section as class_section
       FROM student_classes sc
-      JOIN users u ON sc.student_id = u.id
+      JOIN students s ON sc.student_id = s.id
+      JOIN users u ON s.user_id = u.id
       JOIN classes cl ON sc.class_id = cl.id
       WHERE cl.teacher_id = ? AND sc.status = 'pending'
     `, [teacherId]);

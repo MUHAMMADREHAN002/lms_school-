@@ -1,0 +1,463 @@
+================================================================
+         SCHOOL LMS - COMPLETE PANEL HIERARCHY & AUTHORITY PLAN
+================================================================
+(Parents abhi shamil nahi - baad mai add honge)
+================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OVERALL HIERARCHY (Top to Bottom)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SUPER ADMIN (School Owner / IT Head)
+2. PRINCIPAL
+3. VICE PRINCIPAL
+4. HOD - Head of Department
+5. CLASS TEACHER (Homeroom Teacher)
+6. SUBJECT TEACHER
+7. LIBRARIAN
+8. ACCOUNTANT / FINANCE OFFICER
+9. RECEPTIONIST / FRONT DESK
+10. STUDENT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOTAL PANELS: 10
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+================================================================
+PANEL 1: SUPER ADMIN
+================================================================
+Role: School ka complete system control karta hai.
+      IT head ya school owner is role mai hota hai.
+
+AUTHORITY:
+  - Poore system ka full access
+  - Kisi bhi panel ko lock / unlock kar sakta hai
+  - System settings change kar sakta hai
+
+FUNCTIONS:
+  [User Management]
+  - Tamam users (Principal se le kar Student tak) banata hai
+  - Kisi bhi user ka password reset karta hai
+  - Kisi bhi account ko activate / deactivate karta hai
+  - Roles assign aur change karta hai
+
+  [School Setup]
+  - School ka naam, logo, address, contact set karta hai
+  - Academic year set karta hai (e.g., 2025-2026)
+  - Terms / Semesters define karta hai
+  - Classes aur sections banata hai (e.g., Class 9 - Section A, B, C)
+  - Subjects banata hai aur classes se link karta hai
+  - Departments banata hai
+
+  [System Configuration]
+  - Grading system set karta hai (e.g., A=90-100, B=80-89)
+  - Attendance policy set karta hai (% required for exams)
+  - Fee structure define karta hai (monthly, quarterly, annual)
+  - Notification settings (SMS, Email) configure karta hai
+  - Backup aur restore kar sakta hai
+  - Audit logs dekh sakta hai (kisne kya kiya)
+
+  [Reports]
+  - School-level full reports generate kar sakta hai
+  - Financial reports, attendance reports, result reports sab dekh sakta hai
+
+
+================================================================
+PANEL 2: PRINCIPAL
+================================================================
+Role: School ka academic aur administrative head.
+      Super Admin ke baad sabse zyada authority.
+
+AUTHORITY:
+  - School ke tamam academic operations control karta hai
+  - Staff ko instructions de sakta hai
+  - Students ke mamle final decide karta hai
+
+FUNCTIONS:
+  [Staff Management]
+  - Teachers ki performance dekh sakta hai
+  - Teachers ko warn / notice de sakta hai (system mai record hoga)
+  - Staff attendance dekh sakta hai
+  - Leave applications approve / reject karta hai (staff ki)
+
+  [Academic Oversight]
+  - Tamam classes ka academic progress dekh sakta hai
+  - Exam schedule approve karta hai
+  - Result sheets approve karta hai final hone se pehle
+  - Syllabus completion reports dekh sakta hai
+
+  [Student Management]
+  - Student admission approve / reject karta hai
+  - Student ki TC (Transfer Certificate) issue karta hai
+  - Student suspension / expulsion decide karta hai
+  - Scholarship approve karta hai
+
+  [Announcements]
+  - School-wide announcements bhej sakta hai (poori school ko)
+  - Events schedule karta hai (Sports Day, Annual Function, etc.)
+  - Holidays declare kar sakta hai
+
+  [Reports]
+  - Har class ki performance report dekh sakta hai
+  - Individual teacher ki performance dekh sakta hai
+  - Monthly / Annual school summary reports
+
+
+================================================================
+PANEL 3: VICE PRINCIPAL
+================================================================
+Role: Principal ka assistant. Principal ki gair-mojoodgi mai
+      sab kuch handle karta hai.
+
+AUTHORITY:
+  - Principal jaise hi authority, lekin kuch final decisions
+    Principal ki approval chahti hai (e.g., expulsion, TC)
+
+FUNCTIONS:
+  [Daily Operations]
+  - Rozmarra ka school schedule manage karta hai
+  - Substitute teachers assign karta hai jab koi absent ho
+  - Timetable banata aur manage karta hai
+
+  [Discipline]
+  - Student discipline cases handle karta hai
+  - Warnings aur detentions record karta hai
+  - Discipline history maintain karta hai
+
+  [Staff Coordination]
+  - Department heads se coordination karta hai
+  - Staff meetings schedule karta hai
+  - Staff notices bhejta hai
+
+  [Exam Coordination]
+  - Exam duty rosters banata hai
+  - Seating plans arrange karta hai
+  - Exam related issues resolve karta hai
+
+  [Reports]
+  - Discipline reports
+  - Timetable reports
+  - Substitute teacher logs
+
+
+================================================================
+PANEL 4: HOD - HEAD OF DEPARTMENT
+================================================================
+Role: Apne department (subject group) ka academic in-charge.
+      Example: HOD Science, HOD Arts, HOD Commerce
+
+AUTHORITY:
+  - Sirf apne department ke teachers aur subjects par authority
+  - Dusre departments mai interfere nahi kar sakta
+
+FUNCTIONS:
+  [Department Management]
+  - Apne department ke teachers ko tasks assign karta hai
+  - Syllabus plan banata aur teachers ko distribute karta hai
+  - Department meetings conduct karta hai
+
+  [Academic Quality]
+  - Teachers ke lesson plans check karta hai
+  - Department ke exams ka paper review karta hai
+  - Marking schemes approve karta hai
+
+  [Syllabus Tracking]
+  - Har teacher kitna syllabus complete kar chuka hai wo track karta hai
+  - Pichhe rehne wale teachers ko alert karta hai
+
+  [Resource Management]
+  - Department ke liye books, lab material request karta hai
+  - Lab / resource room schedule manage karta hai
+
+  [Reports]
+  - Department-level academic progress reports
+  - Syllabus completion reports
+  - Department exam analysis
+
+
+================================================================
+PANEL 5: CLASS TEACHER (Homeroom Teacher)
+================================================================
+Role: Ek specific class/section ka in-charge.
+      Example: Class 8-A ka class teacher.
+      Students ke liye first point of contact.
+
+AUTHORITY:
+  - Sirf apni assigned class ke students par authority
+  - Apni class ki complete info access kar sakta hai
+
+FUNCTIONS:
+  [Attendance]
+  - Rozmarra ki attendance mark karta hai (present/absent/late)
+  - Attendance history dekh sakta hai
+  - Zyada absent students ko flag karta hai
+
+  [Student Profile]
+  - Apni class ke students ki complete profile dekh sakta hai
+  - Student performance history dekh sakta hai
+  - Student ko notes / remarks add kar sakta hai
+
+  [Communication]
+  - Apni class ke students ko announcements bhej sakta hai
+  - Parents ko messages bhej sakta hai (system ke through)
+  - Complaints / issues Principal tak forward kar sakta hai
+
+  [Reports & Results]
+  - Apni class ki progress report generate karta hai
+  - Result slips compile karta hai
+  - Class-level attendance report
+
+  [Diary / Homework]
+  - Class diary update karta hai
+  - Homework record maintain karta hai
+
+
+================================================================
+PANEL 6: SUBJECT TEACHER
+================================================================
+Role: Specific subject(s) padhata hai. Ek ya zyada classes
+      mai same subject padha sakta hai.
+
+AUTHORITY:
+  - Sirf apne assigned subjects aur classes mai kaam kar sakta hai
+  - Doosre subjects ya classes access nahi kar sakta
+
+FUNCTIONS:
+  [Content Delivery]
+  - Study material upload karta hai (PDF, videos, notes)
+  - Lecture slides share karta hai
+  - Online assignments/quizzes banata hai
+
+  [Homework & Assignments]
+  - Homework assign karta hai with deadline
+  - Submitted work dekh aur check karta hai
+  - Marks de sakta hai assignment par
+
+  [Marks Entry]
+  - Class tests ke marks enter karta hai
+  - Exam marks enter karta hai
+  - Marks system mai save hote hain aur automatically GPA calculate hota hai
+
+  [Syllabus]
+  - Apna syllabus progress update karta hai (topic by topic)
+  - Lesson plan upload karta hai
+
+  [Attendance (Optional)]
+  - Agar class teacher na ho tab apni period ki attendance le sakta hai
+  - Usually class teacher attendance leta hai
+
+  [Communication]
+  - Students ko subject-related announcements bhej sakta hai
+  - Individual student ko feedback de sakta hai
+
+  [Reports]
+  - Subject-wise result report
+  - Assignment submission report
+  - Syllabus completion report
+
+
+================================================================
+PANEL 7: LIBRARIAN
+================================================================
+Role: School library ka in-charge. Books issue/return track
+      karta hai aur library resources manage karta hai.
+
+AUTHORITY:
+  - Sirf library module access kar sakta hai
+  - Students ki reading history dekh sakta hai
+
+FUNCTIONS:
+  [Book Management]
+  - Books ka record add / update / delete karta hai
+  - Book categories banata hai (Science, Fiction, Reference, etc.)
+  - Book availability status track karta hai
+  - Damaged / lost books record karta hai
+
+  [Issue & Return]
+  - Student ya teacher ko book issue karta hai
+  - Return date set karta hai
+  - Book return record karta hai
+  - Late return par fine calculate karta hai
+
+  [Search & Catalog]
+  - Book search feature manage karta hai
+  - Book reservation system (pehle se book reserve karna)
+
+  [Reports]
+  - Most issued books report
+  - Overdue books report (jinhe time par return nahi kiya)
+  - Student-wise borrowing history
+  - Fine collection report
+
+
+================================================================
+PANEL 8: ACCOUNTANT / FINANCE OFFICER
+================================================================
+Role: School ki financial activities manage karta hai.
+      Fee collection, expenses, payroll sab handle karta hai.
+
+AUTHORITY:
+  - Sirf finance module access kar sakta hai
+  - Kisi student/teacher ki academic info access nahi kar sakta
+
+FUNCTIONS:
+  [Fee Management]
+  - Student fee structure define / update karta hai
+  - Monthly/term fee collection record karta hai
+  - Fee receipts generate karta hai
+  - Outstanding fee list maintain karta hai
+  - Fee reminders bhejta hai (late fee wale students ko)
+  - Scholarship / concession apply karta hai accounts mai
+
+  [Expense Management]
+  - School ke kharche record karta hai
+  - Purchase requests approve / record karta hai
+  - Budget tracking karta hai
+
+  [Payroll]
+  - Staff salaries calculate karta hai
+  - Salary slips generate karta hai
+  - Deductions (tax, loans) record karta hai
+
+  [Reports]
+  - Monthly fee collection report
+  - Outstanding fee report
+  - Expense report
+  - Payroll summary
+  - Annual financial statement
+
+
+================================================================
+PANEL 9: RECEPTIONIST / FRONT DESK
+================================================================
+Role: School ka front office handle karta hai. Visitors,
+      calls, basic inquiries aur student entry/exit manage
+      karta hai.
+
+AUTHORITY:
+  - Limited access - sirf front office related modules
+  - Koi academic data change nahi kar sakta
+
+FUNCTIONS:
+  [Visitor Management]
+  - Visitors ka record maintain karta hai (naam, purpose, time in/out)
+  - Visitor passes generate karta hai
+  - Appointment schedule karta hai (Principal ya teachers se)
+
+  [Student Entry/Exit]
+  - Student late arrival record karta hai
+  - Early leaving record karta hai (parent permission ke baad)
+  - Gate pass generate karta hai
+
+  [Admission Inquiries]
+  - New admission inquiries record karta hai
+  - Basic information de sakta hai
+  - Inquiry forms fill karwata hai (system mai)
+
+  [Communication]
+  - Incoming calls log karta hai
+  - Messages forward karta hai related staff ko
+  - Lost & found items record karta hai
+
+  [Announcements]
+  - Notice board update karta hai (digital)
+  - General information post karta hai
+
+  [Reports]
+  - Daily visitor log
+  - Student late arrival report
+  - Admission inquiry report
+
+
+================================================================
+PANEL 10: STUDENT
+================================================================
+Role: LMS ka end-user. Apna academic data access karta hai,
+      assignments submit karta hai aur school se connected
+      rehta hai.
+
+AUTHORITY:
+  - Sirf apna personal data dekh sakta hai
+  - Dusre students ka data access nahi kar sakta
+  - Koi bhi system data change nahi kar sakta (sirf submit kar sakta hai)
+
+FUNCTIONS:
+  [Dashboard]
+  - Apna GPA / result dekh sakta hai
+  - Upcoming assignments aur exams dekh sakta hai
+  - Announcements dekh sakta hai
+  - Attendance percentage dekh sakta hai
+
+  [Academics]
+  - Subject-wise study material download kar sakta hai
+  - Notes aur lecture slides dekh sakta hai
+  - Syllabus dekh sakta hai (kya padhna hai)
+
+  [Assignments & Quizzes]
+  - Assignments dekh sakta hai
+  - Assignment submit kar sakta hai (file upload ya text)
+  - Online quizzes de sakta hai
+  - Apna submitted work aur marks dekh sakta hai
+
+  [Attendance]
+  - Apni attendance history dekh sakta hai (subject-wise)
+  - Agar attendance kam ho to alert dikhta hai
+
+  [Results & Report Card]
+  - Apna result dekh sakta hai
+  - Digital report card download kar sakta hai
+  - Term-wise / year-wise result history
+
+  [Timetable]
+  - Apna class timetable dekh sakta hai
+  - Exam schedule dekh sakta hai
+
+  [Library]
+  - Available books search kar sakta hai
+  - Apni issued books aur return date dekh sakta hai
+  - Book reservation request kar sakta hai
+
+  [Fee]
+  - Apni fee status dekh sakta hai (paid / pending)
+  - Fee receipts download kar sakta hai
+
+  [Communication]
+  - School announcements aur notices dekh sakta hai
+  - Teachers ko messages bhej sakta hai (subject related)
+  - Complaints / feedback submit kar sakta hai
+
+
+================================================================
+QUICK SUMMARY TABLE
+================================================================
+
+PANEL              | ACCESS LEVEL  | MAIN AREA
+-------------------|---------------|---------------------------
+Super Admin        | Full System   | System Setup & Control
+Principal          | School-wide   | Academic & Admin Head
+Vice Principal     | School-wide   | Operations & Discipline
+HOD                | Department    | Department Academics
+Class Teacher      | One Class     | Class Management
+Subject Teacher    | Own Subjects  | Teaching & Marks
+Librarian          | Library Only  | Book Management
+Accountant         | Finance Only  | Fee & Payroll
+Receptionist       | Front Office  | Visitors & Inquiries
+Student            | Own Data Only | Learning & Submission
+
+================================================================
+FUTURE ADDITION (Phase 2)
+================================================================
+
+PARENT PANEL (baad mai add hoga):
+  - Apne child ki attendance dekh sakta hai
+  - Result aur progress report dekh sakta hai
+  - Fee status aur receipts dekh sakta hai
+  - Teacher se message kar sakta hai
+  - School announcements dekh sakta hai
+  - Child ki timetable dekh sakta hai
+
+================================================================
+                        END OF DOCUMENT
+================================================================

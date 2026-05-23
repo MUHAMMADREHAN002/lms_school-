@@ -14,6 +14,7 @@ import LibraryDashboard from './library/LibraryDashboard'
 import ITDashboard from './it/ITDashboard'
 import LabAssistantDashboard from './lab/LabAssistantDashboard'
 import RectorDashboard from './rector/RectorDashboard'
+import ParentDashboard from './parent/ParentDashboard'
 import API_BASE_URL from '../config/api'
 import './Dashboard.css'
 
@@ -124,6 +125,10 @@ function Dashboard() {
 
   if (userRole === 'student') {
     return <StudentDashboard user={user} onLogout={handleLogout} />
+  }
+
+  if (userRole === 'parent') {
+    return <ParentDashboard user={user} onLogout={handleLogout} />
   }
 
   if (userRole === 'teacher') {

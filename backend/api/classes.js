@@ -88,6 +88,13 @@ router.post('/register', isStudent, async (req, res) => {
     const { class_id } = req.body;
     const student_id = req.user.student_id;
 
+    if (!student_id) {
+      return res.status(404).json({
+        success: false,
+        message: 'Student profile not found for this account. Please sign out and sign in again, or ask admin to approve/repair this student record.'
+      });
+    }
+
     if (!class_id) {
       return res.status(400).json({ success: false, message: 'Class ID is required' });
     }
@@ -108,10 +115,18 @@ router.post('/register', isStudent, async (req, res) => {
       return res.status(400).json({ success: false, message: 'Already registered for this class' });
     }
 
-    await pool.query(
-      'INSERT INTO student_classes (student_id, class_id, status) VALUES (?, ?, ?)',
-      [student_id, class_id, 'pending']
-    );
+    try {
+      await pool.query(
+        'INSERT INTO student_classes (student_id, class_id, status) VALUES (?, ?, ?)',
+        [student_id, class_id, 'pending']
+      );
+    } catch (insertError) {
+      if (insertError.code !== 'ER_BAD_FIELD_ERROR') throw insertError;
+      await pool.query(
+        'INSERT INTO student_classes (student_id, class_id) VALUES (?, ?)',
+        [student_id, class_id]
+      );
+    }
 
     res.status(201).json({ success: true, message: 'Successfully registered for class' });
   } catch (error) {

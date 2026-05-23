@@ -282,7 +282,6 @@ function StudentDashboard({ user, onLogout }) {
     try {
       const response = await fetch(`${API_BASE_URL}/api/timetables/student-timetable`, { headers: { 'Authorization': `Bearer ${token}` } })
       const data = await response.json(); 
-      console.log('[DEBUG] Student Timetable API Response:', data);
       if (data.success) setTimetable(data.timetable || [])
     } catch (error) { console.error(error) }
   }

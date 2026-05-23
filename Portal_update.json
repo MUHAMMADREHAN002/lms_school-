@@ -1,0 +1,1612 @@
+{
+  "report_name": "Portal_update",
+  "generated_at": "2026-05-23T21:00:49.443109",
+  "project": {
+    "root": "c:\\Users\\22001\\Desktop\\school lms\\universitylms.com",
+    "backend_entry": "backend/server.js",
+    "frontend_entry": "frontend/src/App.jsx",
+    "database_config": "backend/config/database.js",
+    "backend_package": "backend/package.json",
+    "frontend_package": "frontend/package.json"
+  },
+  "frontend": {
+    "public_routes": [
+      "/signin",
+      "/signup",
+      "/teacher/signin",
+      "/forgot-password",
+      "/reset-password/:token",
+      "/verify-otp"
+    ],
+    "protected_routes": [
+      "/dashboard",
+      "/teacher/dashboard",
+      "/courses",
+      "/analytics",
+      "/assignments",
+      "/pending-students",
+      "/labs/:labId",
+      "/chat",
+      "/apply",
+      "/apply/:jobId"
+    ],
+    "all_routes": [
+      "/",
+      "/signin",
+      "/signup",
+      "/teacher/signin",
+      "/forgot-password",
+      "/reset-password/:token",
+      "/verify-otp",
+      "/dashboard",
+      "/teacher/dashboard",
+      "/courses",
+      "/analytics",
+      "/assignments",
+      "/pending-students",
+      "/labs/:labId",
+      "/chat",
+      "/apply",
+      "/apply/:jobId"
+    ],
+    "route_page_count": 17,
+    "page_files_count": 122,
+    "page_files": [
+      "pages/Analytics.jsx",
+      "pages/ApplyPage.jsx",
+      "pages/Chat.jsx",
+      "pages/Courses.jsx",
+      "pages/Dashboard.jsx",
+      "pages/ForgotPassword.jsx",
+      "pages/LabPlayer.jsx",
+      "pages/PendingStudents.jsx",
+      "pages/ResetPassword.jsx",
+      "pages/SignIn.jsx",
+      "pages/SignUp.jsx",
+      "pages/StudentAssignments.jsx",
+      "pages/TeacherSignIn.jsx",
+      "pages/VerifyOTP.jsx",
+      "pages/admissions/AdmissionsDashboard.jsx",
+      "pages/admissions/sections/ADStyles.js",
+      "pages/admissions/sections/AdmissionsInterviews.jsx",
+      "pages/admissions/sections/AdmissionsMeritList.jsx",
+      "pages/admissions/sections/AdmissionsOverview.jsx",
+      "pages/admissions/sections/AdmissionsPipeline.jsx",
+      "pages/admissions/sections/AdmissionsVerification.jsx",
+      "pages/bd/BDDashboard.jsx",
+      "pages/bd/sections/BDApplicants.jsx",
+      "pages/bd/sections/BDBulkHires.jsx",
+      "pages/bd/sections/BDGlobalData.jsx",
+      "pages/bd/sections/BDJobs.jsx",
+      "pages/bd/sections/BDLeads.jsx",
+      "pages/bd/sections/BDModals.jsx",
+      "pages/bd/sections/BDOverview.jsx",
+      "pages/bd/sections/BDStyles.js",
+      "pages/exams/ExamsDashboard.jsx",
+      "pages/exams/ExamsModals.jsx",
+      "pages/exams/sections/ExamsMalpractice.jsx",
+      "pages/exams/sections/ExamsResults.jsx",
+      "pages/exams/sections/ExamsSeating.jsx",
+      "pages/exams/sections/ExamsTimeline.jsx",
+      "pages/finance/FinanceDashboard.jsx",
+      "pages/finance/sections/FinExpenses.jsx",
+      "pages/finance/sections/FinFees.jsx",
+      "pages/finance/sections/FinModals.jsx",
+      "pages/finance/sections/FinOverview.jsx",
+      "pages/finance/sections/FinPayroll.jsx",
+      "pages/finance/sections/FinReports.jsx",
+      "pages/hr/HRDashboard.jsx",
+      "pages/hr/HRModals.jsx",
+      "pages/it/ITDashboard.jsx",
+      "pages/it/ITModals.jsx",
+      "pages/it/sections/AuditLogs.jsx",
+      "pages/it/sections/ITInfrastructure.jsx",
+      "pages/it/sections/ITOverview.jsx",
+      "pages/it/sections/ITSecurity.jsx",
+      "pages/it/sections/ITTickets.jsx",
+      "pages/it/sections/SystemConfig.jsx",
+      "pages/it/sections/UserAccess.jsx",
+      "pages/lab/LabAssistantDashboard.jsx",
+      "pages/lab/sections/LabInventory.jsx",
+      "pages/lab/sections/LabSafety.jsx",
+      "pages/library/LibraryDashboard.jsx",
+      "pages/library/LibraryModals.jsx",
+      "pages/library/sections/BookCatalog.jsx",
+      "pages/library/sections/FineTracking.jsx",
+      "pages/library/sections/IssueReturn.jsx",
+      "pages/library/sections/LibraryMembers.jsx",
+      "pages/library/sections/LibraryOverview.jsx",
+      "pages/parent/ParentDashboard.jsx",
+      "pages/principal/PrincipalDashboard.jsx",
+      "pages/principal/sections/EPayroll.jsx",
+      "pages/principal/sections/PDCourseReports.jsx",
+      "pages/principal/sections/PDDataTable.jsx",
+      "pages/principal/sections/PDFeedback.jsx",
+      "pages/principal/sections/PDModals.jsx",
+      "pages/principal/sections/PDOverview.jsx",
+      "pages/principal/sections/PDStyles.js",
+      "pages/principal/sections/PDTimetable.jsx",
+      "pages/rector/RectorDashboard.jsx",
+      "pages/rector/sections/RDActionModal.jsx",
+      "pages/rector/sections/RDDataTable.jsx",
+      "pages/rector/sections/RDOverview.jsx",
+      "pages/rector/sections/RDStrategy.jsx",
+      "pages/rector/sections/RDStyles.js",
+      "pages/registrar/RegistrarDashboard.jsx",
+      "pages/registrar/sections/RegistrarAlumniDirectory.jsx",
+      "pages/registrar/sections/RegistrarDegreeVerification.jsx",
+      "pages/registrar/sections/RegistrarOverview.jsx",
+      "pages/registrar/sections/RegistrarStudentRecords.jsx",
+      "pages/registrar/sections/RegistrarTranscriptRequests.jsx",
+      "pages/student/StudentDashboard.jsx",
+      "pages/student/sections/SDAssignments.jsx",
+      "pages/student/sections/SDAttendance.jsx",
+      "pages/student/sections/SDCourseDetail.jsx",
+      "pages/student/sections/SDFees.jsx",
+      "pages/student/sections/SDGrades.jsx",
+      "pages/student/sections/SDLabs.jsx",
+      "pages/student/sections/SDModals.jsx",
+      "pages/student/sections/SDOverview.jsx",
+      "pages/student/sections/SDRegistration.jsx",
+      "pages/student/sections/SDRightPanel.jsx",
+      "pages/student/sections/SDStyles.js",
+      "pages/student/sections/SDTimetable.jsx",
+      "pages/superadmin/SuperAdminDashboard.jsx",
+      "pages/superadmin/sections/SABDUsers.jsx",
+      "pages/superadmin/sections/SADepartments.jsx",
+      "pages/superadmin/sections/SAFinanceManagers.jsx",
+      "pages/superadmin/sections/SAHODs.jsx",
+      "pages/superadmin/sections/SAOverview.jsx",
+      "pages/superadmin/sections/SAReports.jsx",
+      "pages/superadmin/sections/SAStaffManagement.jsx",
+      "pages/superadmin/sections/SAStyles.js",
+      "pages/teacher/TeacherDashboard.jsx",
+      "pages/teacher/sections/TDAssignments.jsx",
+      "pages/teacher/sections/TDAttendance.jsx",
+      "pages/teacher/sections/TDClasses.jsx",
+      "pages/teacher/sections/TDGrades.jsx",
+      "pages/teacher/sections/TDLabUsage.jsx",
+      "pages/teacher/sections/TDModals.jsx",
+      "pages/teacher/sections/TDOverview.jsx",
+      "pages/teacher/sections/TDPending.jsx",
+      "pages/teacher/sections/TDProfile.jsx",
+      "pages/teacher/sections/TDReports.jsx",
+      "pages/teacher/sections/TDStudents.jsx",
+      "pages/teacher/sections/TDStyles.js",
+      "pages/teacher/sections/TDTimetable.jsx"
+    ],
+    "protected_route_wrapper": "frontend/src/components/ProtectedRoute.jsx",
+    "public_route_wrapper": "frontend/src/components/PublicRoute.jsx"
+  },
+  "backend": {
+    "api_mounts": [
+      {
+        "mount": "direct",
+        "line": "app.post('/api/signin', signinLimiter);   // \u2705 Rate limit: 10 req / 15 min"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/signup', signupLimiter);   // \u2705 Rate limit: 5 req / 1 hr"
+      },
+      {
+        "mount": "/api",
+        "module": "auth.js"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/forgot-password', forgotPasswordLimiter); // \u2705 Rate limit: 5 req / 15 min"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/verify-otp', forgotPasswordLimiter);      // \u2705 Same limit on OTP"
+      },
+      {
+        "mount": "/api",
+        "module": "forgotPassword.js"
+      },
+      {
+        "mount": "/api/users",
+        "module": "users.js"
+      },
+      {
+        "mount": "/api/teachers",
+        "module": "teachers.js"
+      },
+      {
+        "mount": "/api/courses",
+        "module": "courses.js"
+      },
+      {
+        "mount": "/api/assignments",
+        "module": "assignmentFiles.js"
+      },
+      {
+        "mount": "/api/assignments",
+        "module": "assignments.js"
+      },
+      {
+        "mount": "/api/submissions",
+        "module": "studentSubmissions.js"
+      },
+      {
+        "mount": "/api/admin",
+        "module": "admin.js"
+      },
+      {
+        "mount": "/api/principal",
+        "module": "principal.js"
+      },
+      {
+        "mount": "/api/superadmin",
+        "module": "superadmin.js"
+      },
+      {
+        "mount": "/api/bd",
+        "module": "bd.js"
+      },
+      {
+        "mount": "/api/attendance",
+        "module": "attendance.js"
+      },
+      {
+        "mount": "/api/grades",
+        "module": "grades.js"
+      },
+      {
+        "mount": "/api/progress",
+        "module": "progress.js"
+      },
+      {
+        "mount": "/api/challans",
+        "module": "challans.js"
+      },
+      {
+        "mount": "/api/timetables",
+        "module": "timetables.js"
+      },
+      {
+        "mount": "/api/classes",
+        "module": "classes.js"
+      },
+      {
+        "mount": "/api/logs",
+        "module": "logs.js"
+      },
+      {
+        "mount": "/api/labs",
+        "module": "labs.js"
+      },
+      {
+        "mount": "/api/pending-students",
+        "module": "pending-students.js"
+      },
+      {
+        "mount": "/api/students",
+        "module": "students.js"
+      },
+      {
+        "mount": "/api/feedback",
+        "module": "feedback.js"
+      },
+      {
+        "mount": "/api/chat",
+        "module": "chat.js"
+      },
+      {
+        "mount": "/api/parents",
+        "module": "parents.js"
+      },
+      {
+        "mount": "/api/hr",
+        "module": "hr.js"
+      },
+      {
+        "mount": "/api/finance",
+        "module": "finance.js"
+      }
+    ],
+    "api_modules": [
+      "admin.js",
+      "admissions.js",
+      "assignmentFiles.js",
+      "assignments.js",
+      "attendance.js",
+      "auth.js",
+      "bd.js",
+      "challans.js",
+      "chat.js",
+      "classes.js",
+      "courses.js",
+      "exams.js",
+      "feedback.js",
+      "finance.js",
+      "forgotPassword.js",
+      "grades.js",
+      "hr.js",
+      "it.js",
+      "labs.js",
+      "library.js",
+      "logs.js",
+      "parents.js",
+      "pending-students.js",
+      "principal.js",
+      "progress.js",
+      "rector.js",
+      "registrar.js",
+      "reports.js",
+      "studentSubmissions.js",
+      "students.js",
+      "superadmin.js",
+      "teachers.js",
+      "timetables.js",
+      "users.js"
+    ],
+    "api_module_count": 34,
+    "api_endpoints": {
+      "admin.js": [
+        {
+          "method": "GET",
+          "path": "/teachers"
+        },
+        {
+          "method": "POST",
+          "path": "/teachers"
+        },
+        {
+          "method": "PUT",
+          "path": "/teachers/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/teachers/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/students"
+        },
+        {
+          "method": "POST",
+          "path": "/students"
+        },
+        {
+          "method": "PUT",
+          "path": "/students/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/students/:id"
+        }
+      ],
+      "admissions.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/pipeline"
+        },
+        {
+          "method": "GET",
+          "path": "/verifications"
+        },
+        {
+          "method": "POST",
+          "path": "/verifications/action"
+        },
+        {
+          "method": "GET",
+          "path": "/interviews"
+        },
+        {
+          "method": "GET",
+          "path": "/merit-list"
+        },
+        {
+          "method": "GET",
+          "path": "/activities"
+        }
+      ],
+      "assignmentFiles.js": [
+        {
+          "method": "POST",
+          "path": "/:assignmentId/upload"
+        },
+        {
+          "method": "GET",
+          "path": "/:assignmentId/download"
+        }
+      ],
+      "assignments.js": [
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/my-assignments"
+        },
+        {
+          "method": "GET",
+          "path": "/course/:courseId"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        }
+      ],
+      "attendance.js": [
+        {
+          "method": "POST",
+          "path": "/mark"
+        },
+        {
+          "method": "GET",
+          "path": "/class/:class_id/date/:date"
+        },
+        {
+          "method": "GET",
+          "path": "/class/:class_id/students"
+        },
+        {
+          "method": "GET",
+          "path": "/my-attendance"
+        },
+        {
+          "method": "GET",
+          "path": "/history"
+        },
+        {
+          "method": "GET",
+          "path": "/history/all"
+        }
+      ],
+      "auth.js": [
+        {
+          "method": "GET",
+          "path": "/campuses"
+        },
+        {
+          "method": "POST",
+          "path": "/signup"
+        },
+        {
+          "method": "POST",
+          "path": "/signin"
+        },
+        {
+          "method": "POST",
+          "path": "/teacher/signup"
+        },
+        {
+          "method": "POST",
+          "path": "/teacher/signin"
+        },
+        {
+          "method": "POST",
+          "path": "/verify-otp"
+        },
+        {
+          "method": "GET",
+          "path": "/verify-token"
+        }
+      ],
+      "bd.js": [
+        {
+          "method": "GET",
+          "path": "/public/jobs"
+        },
+        {
+          "method": "GET",
+          "path": "/public/job-by-token/:token"
+        },
+        {
+          "method": "GET",
+          "path": "/public/jobs/:id"
+        },
+        {
+          "method": "POST",
+          "path": "/public/apply"
+        },
+        {
+          "method": "GET",
+          "path": "/overview"
+        },
+        {
+          "method": "GET",
+          "path": "/leads"
+        },
+        {
+          "method": "POST",
+          "path": "/leads"
+        },
+        {
+          "method": "PUT",
+          "path": "/leads/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/leads/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/jobs"
+        },
+        {
+          "method": "POST",
+          "path": "/jobs"
+        },
+        {
+          "method": "PUT",
+          "path": "/jobs/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/jobs/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/applicants"
+        },
+        {
+          "method": "POST",
+          "path": "/applicants"
+        },
+        {
+          "method": "PUT",
+          "path": "/applicants/:id/status"
+        },
+        {
+          "method": "DELETE",
+          "path": "/applicants/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/bulk-hires"
+        },
+        {
+          "method": "POST",
+          "path": "/bulk-hires"
+        },
+        {
+          "method": "PUT",
+          "path": "/bulk-hires/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/bulk-hires/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/global/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/global/campuses"
+        },
+        {
+          "method": "GET",
+          "path": "/global/teachers"
+        },
+        {
+          "method": "GET",
+          "path": "/global/students"
+        },
+        {
+          "method": "GET",
+          "path": "/global/classes"
+        }
+      ],
+      "challans.js": [
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/student/:studentId"
+        },
+        {
+          "method": "GET",
+          "path": "/my-challans"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id/status"
+        },
+        {
+          "method": "GET",
+          "path": "/"
+        }
+      ],
+      "chat.js": [
+        {
+          "method": "GET",
+          "path": "/users"
+        },
+        {
+          "method": "GET",
+          "path": "/conversations"
+        },
+        {
+          "method": "GET",
+          "path": "/messages/:otherUserId"
+        },
+        {
+          "method": "POST",
+          "path": "/read/:otherUserId"
+        },
+        {
+          "method": "POST",
+          "path": "/messages"
+        }
+      ],
+      "classes.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/teacher/my-classes"
+        },
+        {
+          "method": "GET",
+          "path": "/available"
+        },
+        {
+          "method": "POST",
+          "path": "/register"
+        },
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        },
+        {
+          "method": "POST",
+          "path": "/:id/assign-student"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id/remove-student/:studentId"
+        },
+        {
+          "method": "GET",
+          "path": "/:id/students"
+        },
+        {
+          "method": "GET",
+          "path": "/:id/courses"
+        }
+      ],
+      "courses.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "PATCH",
+          "path": "/:id/status"
+        },
+        {
+          "method": "POST",
+          "path": "/:courseId/enroll"
+        },
+        {
+          "method": "GET",
+          "path": "/my-enrollments"
+        },
+        {
+          "method": "GET",
+          "path": "/:courseId/students"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        }
+      ],
+      "exams.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/list"
+        },
+        {
+          "method": "POST",
+          "path": "/create"
+        },
+        {
+          "method": "GET",
+          "path": "/results/:examId"
+        },
+        {
+          "method": "POST",
+          "path": "/results"
+        },
+        {
+          "method": "GET",
+          "path": "/student-schedule"
+        }
+      ],
+      "feedback.js": [
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/analytics/courses"
+        },
+        {
+          "method": "GET",
+          "path": "/analytics/labs"
+        }
+      ],
+      "finance.js": [
+        {
+          "method": "GET",
+          "path": "/my-challans"
+        },
+        {
+          "method": "GET",
+          "path": "/my-payroll"
+        },
+        {
+          "method": "GET",
+          "path": "/expenses"
+        },
+        {
+          "method": "GET",
+          "path": "/overview"
+        },
+        {
+          "method": "GET",
+          "path": "/challans"
+        },
+        {
+          "method": "POST",
+          "path": "/challans"
+        },
+        {
+          "method": "PUT",
+          "path": "/challans/:id/status"
+        },
+        {
+          "method": "DELETE",
+          "path": "/challans/:id"
+        },
+        {
+          "method": "POST",
+          "path": "/challans/:id/remind"
+        },
+        {
+          "method": "POST",
+          "path": "/challans/mark-overdue"
+        },
+        {
+          "method": "GET",
+          "path": "/payroll"
+        },
+        {
+          "method": "POST",
+          "path": "/payroll"
+        },
+        {
+          "method": "POST",
+          "path": "/payroll/:id/disburse"
+        },
+        {
+          "method": "POST",
+          "path": "/payroll/disburse-all"
+        },
+        {
+          "method": "POST",
+          "path": "/expenses"
+        },
+        {
+          "method": "DELETE",
+          "path": "/expenses/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/students-list"
+        },
+        {
+          "method": "GET",
+          "path": "/employees-list"
+        }
+      ],
+      "forgotPassword.js": [
+        {
+          "method": "POST",
+          "path": "/forgot-password"
+        },
+        {
+          "method": "POST",
+          "path": "/verify-reset-token"
+        },
+        {
+          "method": "POST",
+          "path": "/reset-password"
+        }
+      ],
+      "grades.js": [
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "POST",
+          "path": "/bulk"
+        },
+        {
+          "method": "GET",
+          "path": "/course/:courseId"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/my-grades"
+        }
+      ],
+      "hr.js": [
+        {
+          "method": "GET",
+          "path": "/my-leaves"
+        },
+        {
+          "method": "POST",
+          "path": "/my-leaves"
+        },
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/employees"
+        },
+        {
+          "method": "POST",
+          "path": "/employees"
+        },
+        {
+          "method": "PUT",
+          "path": "/employees/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/employees/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/leave-requests"
+        },
+        {
+          "method": "POST",
+          "path": "/leave-requests/:id/status"
+        },
+        {
+          "method": "GET",
+          "path": "/jobs"
+        },
+        {
+          "method": "POST",
+          "path": "/jobs"
+        },
+        {
+          "method": "DELETE",
+          "path": "/jobs/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/announcements"
+        },
+        {
+          "method": "GET",
+          "path": "/attendance-trend"
+        }
+      ],
+      "it.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/tickets"
+        },
+        {
+          "method": "POST",
+          "path": "/tickets"
+        },
+        {
+          "method": "PUT",
+          "path": "/tickets/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/config"
+        },
+        {
+          "method": "DELETE",
+          "path": "/users/:id"
+        },
+        {
+          "method": "PUT",
+          "path": "/users/:id"
+        },
+        {
+          "method": "POST",
+          "path": "/users/bulk"
+        },
+        {
+          "method": "POST",
+          "path": "/config"
+        },
+        {
+          "method": "GET",
+          "path": "/logs"
+        }
+      ],
+      "labs.js": [
+        {
+          "method": "POST",
+          "path": "/log-start"
+        },
+        {
+          "method": "POST",
+          "path": "/log-end"
+        },
+        {
+          "method": "GET",
+          "path": "/usage/student/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/usage/all"
+        },
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/usage/:id"
+        }
+      ],
+      "library.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/books"
+        },
+        {
+          "method": "GET",
+          "path": "/members"
+        },
+        {
+          "method": "GET",
+          "path": "/transactions"
+        },
+        {
+          "method": "GET",
+          "path": "/fines"
+        },
+        {
+          "method": "POST",
+          "path": "/books"
+        },
+        {
+          "method": "POST",
+          "path": "/members"
+        },
+        {
+          "method": "POST",
+          "path": "/issue"
+        },
+        {
+          "method": "PUT",
+          "path": "/books/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/books/:id"
+        }
+      ],
+      "logs.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        }
+      ],
+      "parents.js": [
+        {
+          "method": "GET",
+          "path": "/children"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/overview"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/attendance"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/assignments"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/results"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/fees"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/timetable"
+        },
+        {
+          "method": "GET",
+          "path": "/children/:studentId/notices"
+        }
+      ],
+      "pending-students.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id/approve"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id/reject"
+        }
+      ],
+      "principal.js": [
+        {
+          "method": "GET",
+          "path": "/engagement-stats"
+        },
+        {
+          "method": "GET",
+          "path": "/teachers"
+        },
+        {
+          "method": "POST",
+          "path": "/teachers"
+        },
+        {
+          "method": "PUT",
+          "path": "/teachers/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/teachers/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/students"
+        },
+        {
+          "method": "POST",
+          "path": "/students"
+        },
+        {
+          "method": "PUT",
+          "path": "/students/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/students/:id"
+        }
+      ],
+      "progress.js": [
+        {
+          "method": "GET",
+          "path": "/student/:studentId/course/:courseId"
+        },
+        {
+          "method": "POST",
+          "path": "/remarks"
+        },
+        {
+          "method": "GET",
+          "path": "/my-progress"
+        }
+      ],
+      "rector.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/faculty"
+        },
+        {
+          "method": "GET",
+          "path": "/students"
+        },
+        {
+          "method": "GET",
+          "path": "/compliance"
+        },
+        {
+          "method": "GET",
+          "path": "/finance"
+        },
+        {
+          "method": "GET",
+          "path": "/departments"
+        },
+        {
+          "method": "GET",
+          "path": "/research"
+        },
+        {
+          "method": "GET",
+          "path": "/strategy"
+        }
+      ],
+      "registrar.js": [
+        {
+          "method": "GET",
+          "path": "/stats"
+        },
+        {
+          "method": "GET",
+          "path": "/students"
+        },
+        {
+          "method": "PUT",
+          "path": "/students/:roll_number/status"
+        },
+        {
+          "method": "GET",
+          "path": "/verifications/pending"
+        },
+        {
+          "method": "POST",
+          "path": "/verifications/action"
+        },
+        {
+          "method": "GET",
+          "path": "/transcripts"
+        },
+        {
+          "method": "POST",
+          "path": "/transcripts/process"
+        },
+        {
+          "method": "GET",
+          "path": "/alumni"
+        }
+      ],
+      "reports.js": [
+        {
+          "method": "POST",
+          "path": "/generate/:courseId"
+        },
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/campus"
+        },
+        {
+          "method": "GET",
+          "path": "/my"
+        },
+        {
+          "method": "GET",
+          "path": "/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/:id/details"
+        }
+      ],
+      "students.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "POST",
+          "path": "/bulk"
+        },
+        {
+          "method": "POST",
+          "path": "/bulk-json"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        }
+      ],
+      "studentSubmissions.js": [
+        {
+          "method": "POST",
+          "path": "/:assignmentId/submit"
+        },
+        {
+          "method": "GET",
+          "path": "/:submissionId/download"
+        },
+        {
+          "method": "GET",
+          "path": "/course/:courseId"
+        },
+        {
+          "method": "GET",
+          "path": "/assignment/:assignmentId"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id/grade"
+        }
+      ],
+      "superadmin.js": [
+        {
+          "method": "GET",
+          "path": "/overview"
+        },
+        {
+          "method": "GET",
+          "path": "/campuses"
+        },
+        {
+          "method": "POST",
+          "path": "/campuses"
+        },
+        {
+          "method": "PUT",
+          "path": "/campuses/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/campuses/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/principals"
+        },
+        {
+          "method": "POST",
+          "path": "/principals"
+        },
+        {
+          "method": "PUT",
+          "path": "/principals/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/principals/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/principals/:id/details"
+        },
+        {
+          "method": "GET",
+          "path": "/bds"
+        },
+        {
+          "method": "POST",
+          "path": "/bds"
+        },
+        {
+          "method": "PUT",
+          "path": "/bds/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/bds/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/bds/:id/details"
+        },
+        {
+          "method": "GET",
+          "path": "/staff/:role"
+        },
+        {
+          "method": "POST",
+          "path": "/staff"
+        },
+        {
+          "method": "PUT",
+          "path": "/staff/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/staff/:id"
+        }
+      ],
+      "teachers.js": [
+        {
+          "method": "GET",
+          "path": "/pending-enrollments"
+        },
+        {
+          "method": "POST",
+          "path": "/enrollments/:enrollmentId/approve"
+        },
+        {
+          "method": "POST",
+          "path": "/class-requests/:requestId/approve"
+        },
+        {
+          "method": "POST",
+          "path": "/class-requests/:requestId/reject"
+        },
+        {
+          "method": "GET",
+          "path": "/students"
+        },
+        {
+          "method": "POST",
+          "path": "/students"
+        },
+        {
+          "method": "GET",
+          "path": "/courses/:courseId/assignments"
+        },
+        {
+          "method": "GET",
+          "path": "/assignments/:assignmentId/submissions"
+        },
+        {
+          "method": "POST",
+          "path": "/submissions/:submissionId/grade"
+        },
+        {
+          "method": "GET",
+          "path": "/courses"
+        },
+        {
+          "method": "GET",
+          "path": "/stats"
+        }
+      ],
+      "timetables.js": [
+        {
+          "method": "POST",
+          "path": "/"
+        },
+        {
+          "method": "GET",
+          "path": "/my-timetable"
+        },
+        {
+          "method": "GET",
+          "path": "/student-timetable"
+        },
+        {
+          "method": "GET",
+          "path": "/"
+        },
+        {
+          "method": "PUT",
+          "path": "/:id"
+        },
+        {
+          "method": "DELETE",
+          "path": "/:id"
+        },
+        {
+          "method": "GET",
+          "path": "/class/:classId"
+        },
+        {
+          "method": "GET",
+          "path": "/history"
+        }
+      ],
+      "users.js": [
+        {
+          "method": "GET",
+          "path": "/"
+        }
+      ]
+    },
+    "duplicate_route_mounts": [],
+    "duplicate_api_routes": [],
+    "direct_server_routes": [
+      {
+        "mount": "direct",
+        "line": "app.post('/api/signin', signinLimiter);   // \u2705 Rate limit: 10 req / 15 min"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/signup', signupLimiter);   // \u2705 Rate limit: 5 req / 1 hr"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/forgot-password', forgotPasswordLimiter); // \u2705 Rate limit: 5 req / 15 min"
+      },
+      {
+        "mount": "direct",
+        "line": "app.post('/api/verify-otp', forgotPasswordLimiter);      // \u2705 Same limit on OTP"
+      }
+    ],
+    "auth_middleware": "backend/middleware/auth.js",
+    "database_config": "backend/config/database.js"
+  },
+  "role_surface": {
+    "auth_roles": [
+      "super_admin",
+      "principal",
+      "admin",
+      "teacher",
+      "student",
+      "bd_agent",
+      "rector",
+      "finance_manager",
+      "hr_manager",
+      "registrar",
+      "admission_officer",
+      "library_manager",
+      "librarian",
+      "parent",
+      "lab_assistant",
+      "it_admin"
+    ],
+    "frontend_portals_detected": [
+      "superadmin",
+      "principal",
+      "rector",
+      "bd",
+      "finance",
+      "admissions",
+      "registrar",
+      "hr",
+      "it",
+      "library",
+      "lab",
+      "parent",
+      "student",
+      "teacher"
+    ],
+    "backend_api_roles": [
+      "super_admin",
+      "principal",
+      "admin",
+      "teacher",
+      "student",
+      "bd_agent",
+      "rector",
+      "finance_manager",
+      "hr_manager",
+      "registrar",
+      "admission_officer",
+      "librarian",
+      "parent"
+    ],
+    "missing_school_roles": [
+      "vice_principal",
+      "class_teacher",
+      "subject_teacher",
+      "receptionist",
+      "parent_dashboard"
+    ],
+    "notes": [
+      "Parent portal exists in frontend pages, but frontend App routing does not include a parent-specific route.",
+      "School role labels are university-centric and need school terminology updates.",
+      "Teacher and principal roles are present, but separate class teacher and subject teacher workflows are not explicitly implemented."
+    ]
+  },
+  "gaps_and_risks": {
+    "frontend": [
+      "No dedicated parent dashboard route in App.jsx despite pages/parent/ParentDashboard.jsx existing.",
+      "No explicit vice-principal or receptionist route in App.jsx or API roles.",
+      "Public and protected routes use the same Dashboard component for /dashboard and /teacher/dashboard, suggesting shared UI rather than role-specific pages."
+    ],
+    "backend": [
+      "Duplicate mount of /api/assignments to assignmentFiles.js and assignments.js, causing route collision risk.",
+      "Auth middleware allows many legacy role names which may not map cleanly to school roles.",
+      "No explicit API module mount for some frontend page modules, e.g. parent portal may rely on generic /api/parents only."
+    ],
+    "security": [
+      "JWT secret and CORS origins are only configured via .env; no explicit runtime validation seen.",
+      "No HTTPS redirect or security headers are present in server.js.",
+      "No automated test suite detected in repository."
+    ]
+  },
+  "recommendations": [
+    {
+      "area": "Role alignment",
+      "actions": [
+        "Map existing backend role names into school-friendly terms without renaming database tables immediately.",
+        "Add separate frontend routes for /parent/dashboard, /reception/dashboard, /vice-principal/dashboard, and /class-teacher/dashboard.",
+        "Use role metadata in auth token payload to drive route access and sidebar visibility."
+      ]
+    },
+    {
+      "area": "Backend REST surface",
+      "actions": [
+        "Resolve duplicate /api/assignments mount by using distinct base paths or merging assignment endpoints.",
+        "Document each API module purpose and expected request/response contract.",
+        "Add express-validator or schema validation for core POST/PUT endpoints."
+      ]
+    },
+    {
+      "area": "Frontend portal structure",
+      "actions": [
+        "Convert generic Dashboard.jsx into truly role-specific dashboard containers if needed.",
+        "Ensure pages under pages/parent and other role folders are reachable through routes and menu items.",
+        "Hide or disable unused university-specific portals until they are adapted for school workflows."
+      ]
+    },
+    {
+      "area": "Documentation and delivery",
+      "actions": [
+        "Update README and project docs with env keys, setup commands, and API map.",
+        "Generate a school-focused PRD from the existing plan file and this JSON report.",
+        "Add a Portal_update.json artifact to track role mapping and improvement scope."
+      ]
+    }
+  ]
+}

@@ -19,7 +19,39 @@ const verifyToken = async (req, res, next) => {
     const { pool } = require('../config/database');
     if (decoded.role === 'student') {
       const [student] = await pool.query('SELECT id FROM students WHERE user_id = ?', [decoded.id]);
-      if (student.length > 0) req.user.student_id = student[0].id;
+      if (student.length > 0) {
+        req.user.student_id = student[0].id;
+      } else {
+        const { generateRollNumber } = require('../utils/rollNumber');
+        const semester = decoded.semester || 1;
+        let rollNumber = null;
+
+        try {
+          rollNumber = await generateRollNumber(decoded.campus_id, semester);
+        } catch (rollErr) {
+          console.warn('[Auth] Could not generate roll number while repairing student profile:', rollErr.message);
+        }
+
+        if (!rollNumber) {
+          rollNumber = `STU-${decoded.id}-${Date.now().toString().slice(-5)}`;
+        }
+
+        try {
+          const [created] = await pool.query(
+            'INSERT INTO students (user_id, roll_number, semester, admission_year) VALUES (?, ?, ?, ?)',
+            [decoded.id, rollNumber, semester, new Date().getFullYear()]
+          );
+          req.user.student_id = created.insertId;
+          console.warn(`[Auth] Repaired missing student profile for user_id ${decoded.id}`);
+        } catch (repairErr) {
+          const [retryStudent] = await pool.query('SELECT id FROM students WHERE user_id = ?', [decoded.id]);
+          if (retryStudent.length > 0) {
+            req.user.student_id = retryStudent[0].id;
+          } else {
+            console.error('[Auth] Failed to repair missing student profile:', repairErr);
+          }
+        }
+      }
     } else if (['teacher', 'principal', 'admin', 'bd_agent', 'rector'].includes(decoded.role)) {
       const [employee] = await pool.query('SELECT id FROM employees WHERE user_id = ?', [decoded.id]);
       if (employee.length > 0) req.user.employee_id = employee[0].id;
@@ -97,6 +129,17 @@ const isStudent = (req, res, next) => {
   next();
 };
 
+// Middleware to check if user is a parent
+const isParent = (req, res, next) => {
+  if (req.user.role !== 'parent') {
+    return res.status(403).json({
+      success: false,
+      message: 'Access denied. Parents only.'
+    });
+  }
+  next();
+};
+
 // Middleware to check if user is a BD Agent
 const isBDAgent = (req, res, next) => {
   if (!['bd_agent', 'super_admin'].includes(req.user.role)) {
@@ -110,7 +153,7 @@ const isBDAgent = (req, res, next) => {
 
 // Chat: HOD, Admin, Teacher, Student, and Institutional Masters can use chat. Super Admin cannot.
 const isChatUser = (req, res, next) => {
-  const allowed = ['admin', 'principal', 'teacher', 'student', 'bd_agent', 'rector', 'hr_manager', 'finance_manager', 'registrar', 'admission_officer', 'library_manager', 'librarian'];
+  const allowed = ['admin', 'principal', 'teacher', 'student', 'parent', 'bd_agent', 'rector', 'hr_manager', 'finance_manager', 'registrar', 'admission_officer', 'library_manager', 'librarian'];
 
   if (!allowed.includes(req.user.role)) {
     return res.status(403).json({
@@ -179,6 +222,7 @@ module.exports = {
   isPrincipal,
   isSuperAdmin,
   isStudent,
+  isParent,
   isBDAgent,
   isChatUser,
   isFinanceManager,

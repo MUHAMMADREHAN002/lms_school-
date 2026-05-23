@@ -95,6 +95,11 @@ router.post('/', async (req, res) => {
 
     const semNum = semester || 1;
     const rollNumber = await generateRollNumber(campus_id, semNum);
+    
+    if (!rollNumber) {
+      return res.status(400).json({ success: false, message: 'Could not generate roll number. Please ensure the campus has a valid dept_code.' });
+    }
+
     const hashedPassword = await bcrypt.hash(password, 12);
 
     const [result] = await pool.query(
@@ -189,6 +194,12 @@ router.post('/bulk', upload.single('file'), async (req, res) => {
 
           const semNum = semester || 1;
           const rollNumber = await generateRollNumber(campus_id, semNum);
+          
+          if (!rollNumber) {
+            errors.push(`Could not generate roll number for ${email}. Ensure campus has a dept_code.`);
+            continue;
+          }
+
           const hashedPassword = await bcrypt.hash(password || 'Password123', 10);
 
           const [result] = await pool.query(
@@ -252,6 +263,12 @@ router.post('/bulk-json', express.json(), async (req, res) => {
 
       const semNum = semester || 1;
       const rollNumber = await generateRollNumber(campus_id, semNum);
+      
+      if (!rollNumber) {
+        errors.push(`Could not generate roll number for ${email}. Ensure campus has a dept_code.`);
+        continue;
+      }
+
       const hashedPassword = await bcrypt.hash(password || 'Password123', 10);
 
       const [result] = await pool.query(
